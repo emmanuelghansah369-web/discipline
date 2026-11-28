@@ -1,0 +1,132 @@
+
+.app-settings-section {
+  margin: 35px 0;
+  color: var(--text);
+}
+
+.settings-heading {
+  margin-bottom: 22px;
+}
+
+.settings-heading h2 {
+  margin: 8px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+}
+
+.settings-heading p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.settings-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+}
+
+.setting-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 0;
+}
+
+.setting-item h3 {
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+
+.setting-item p {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 0;
+}
+
+.setting-item select {
+  min-width: 120px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  outline: none;
+}
+
+.setting-item select:focus {
+  border-color: var(--gold);
+}
+
+.setting-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 12px 0;
+}
+
+.settings-saved {
+  color: var(--muted);
+  font-size: 11px;
+  margin: 25px 0 0;
+}
+
+.settings-saved span {
+  color: var(--green);
+  margin-right: 6px;
+}
+
+.settings-switch {
+  position: relative;
+  display: inline-block;
+  width: 46px;
+  height: 25px;
+  flex-shrink: 0;
+}
+
+.settings-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.settings-slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background: var(--surface-3);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.settings-slider::before {
+  content: "";
+  position: absolute;
+  height: 17px;
+  width: 17px;
+  left: 3px;
+  bottom: 3px;
+  background: var(--muted);
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.settings-switch input:checked + .settings-slider {
+  background: var(--green);
+}
+
+.settings-switch input:checked + .settings-slider::before {
+  transform: translateX(21px);
+  background: white;
+}
+
+@media (max-width: 600px) {
+  .setting-item {
+    align-items: flex-start;
+  }
+
+  .setting-item select {
+    min-width: 100px;
+  }
+}

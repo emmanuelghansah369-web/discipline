@@ -1,0 +1,101 @@
+
+.data-backup {
+  width: 100%;
+  padding: 28px;
+  margin-top: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+
+.backup-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.backup-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  color: var(--gold);
+  background: var(--surface-2);
+  font-size: 25px;
+}
+
+.backup-heading h2 {
+  margin: 0 0 6px;
+  color: var(--text);
+  font-family: "Playfair Display", serif;
+}
+
+.backup-heading p,
+.backup-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.backup-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.backup-card {
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface-2);
+}
+
+.backup-card h3 {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-size: 16px;
+}
+
+.backup-card button {
+  margin-top: 20px;
+  padding: 11px 18px;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  background: var(--gold);
+  color: #090b09;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.backup-card button:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+.backup-message {
+  margin-top: 20px;
+  color: var(--green);
+  font-size: 14px;
+}
+
+.backup-date,
+.backup-warning {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 650px) {
+  .data-backup {
+    padding: 18px;
+  }
+
+  .backup-actions {
+    grid-template-columns: 1fr;
+  }
+}

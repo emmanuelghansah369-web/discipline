@@ -1,0 +1,134 @@
+
+.dashboard-overview {
+  background: linear-gradient(135deg, var(--surface), var(--sidebar));
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 30px;
+  margin-bottom: 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dashboard-overview::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: var(--gold);
+  opacity: 0.045;
+  filter: blur(55px);
+  top: -100px;
+  right: -60px;
+  pointer-events: none;
+}
+
+.overview-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.overview-eyebrow {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  font-weight: 700;
+}
+
+.overview-top h1 {
+  color: var(--text);
+  font-size: 34px;
+  margin: 12px 0 5px;
+  font-family: "Playfair Display", serif;
+}
+
+.overview-date {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0;
+}
+
+.overview-day {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.overview-day span {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.overview-day strong {
+  color: var(--gold-light);
+  font-size: 36px;
+}
+
+.overview-progress {
+  margin-top: 30px;
+}
+
+.overview-progress-track {
+  height: 8px;
+  background: var(--surface-3);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.overview-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--green), var(--gold));
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.overview-progress-details {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.overview-message {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.overview-message span {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.overview-message p {
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 9px 0 0;
+}
+
+@media (max-width: 600px) {
+  .dashboard-overview {
+    padding: 21px;
+  }
+
+  .overview-top h1 {
+    font-size: 26px;
+  }
+
+  .overview-day strong {
+    font-size: 28px;
+  }
+
+  .overview-day span {
+    font-size: 8px;
+  }
+}

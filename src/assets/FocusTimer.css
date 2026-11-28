@@ -1,0 +1,350 @@
+
+/* STAGE 5 — FOCUS TIMER */
+
+.focus-section {
+  margin-top: 48px;
+}
+
+.focus-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.focus-heading h2 {
+  margin: 9px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  color: var(--text);
+}
+
+.focus-heading p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.focus-settings-button {
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.focus-settings {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding: 18px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.focus-settings label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.focus-settings input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+}
+
+.focus-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.8fr);
+  gap: 18px;
+}
+
+.focus-timer-card,
+.focus-summary {
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  background: var(--surface);
+}
+
+.focus-timer-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.focus-mode-switch {
+  display: flex;
+  gap: 5px;
+  padding: 5px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-2);
+}
+
+.focus-mode-switch button {
+  padding: 9px 22px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+}
+
+.focus-mode-switch button.active {
+  background: var(--gold);
+  color: #171717;
+  font-weight: 700;
+}
+
+.timer-ring {
+  position: relative;
+  width: min(100%, 260px);
+  aspect-ratio: 1;
+  margin: 25px auto;
+}
+
+.timer-ring svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.timer-ring-track,
+.timer-ring-progress {
+  fill: none;
+  stroke-width: 5;
+}
+
+.timer-ring-track {
+  stroke: var(--surface-3);
+}
+
+.timer-ring-progress {
+  stroke: var(--gold);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.5s linear;
+}
+
+.timer-display {
+  position: absolute;
+  inset: 0;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  z-index: 10;
+  color: #ffffff;
+  pointer-events: none;
+}
+
+.timer-display span {
+  color: #b5b5b5 !important;
+  font-size: 10px;
+}
+
+.timer-display strong {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  color: #f5f0e6 !important;
+  font-size: 52px !important;
+  font-weight: 700 !important;
+  line-height: 1.2;
+  margin: 12px 0;
+}
+
+.timer-display span {
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.timer-display strong {
+  margin: 12px 0;
+  color: var(--text);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(38px, 5vw, 55px);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -2px;
+}
+
+.timer-display small {
+  color: var(--gold-light);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.timer-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+}
+
+.timer-start {
+  min-width: 155px;
+  padding: 14px 24px;
+  border: 1px solid var(--gold);
+  border-radius: 9px;
+  background: var(--gold);
+  color: #171717;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.timer-start:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+.timer-reset {
+  width: 43px;
+  height: 43px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.focus-presets {
+  width: 100%;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+.focus-presets > span {
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.focus-presets > div {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.focus-presets button {
+  padding: 8px 13px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.focus-presets button.selected {
+  border-color: var(--gold);
+  color: var(--gold-light);
+}
+
+.focus-summary {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.focus-summary-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.focus-summary-icon {
+  color: var(--gold);
+  font-size: 22px;
+}
+
+.focus-stat {
+  padding-bottom: 17px;
+  border-bottom: 1px solid var(--border);
+}
+
+.focus-stat > span,
+.focus-stat > small {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.focus-stat > strong {
+  display: block;
+  margin: 8px 0 5px;
+  color: var(--gold-light);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 30px;
+}
+
+.focus-stat > strong small {
+  font-size: 12px;
+}
+
+.focus-quote {
+  padding: 15px;
+  border-left: 2px solid var(--gold);
+  background: var(--surface-2);
+  color: var(--muted);
+  font-family: "Playfair Display", serif;
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+@media (max-width: 750px) {
+  .focus-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .focus-summary {
+    gap: 17px;
+  }
+}
+
+@media (max-width: 500px) {
+  .focus-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .focus-settings {
+    grid-template-columns: 1fr;
+  }
+
+  .focus-timer-card,
+  .focus-summary {
+    padding: 20px;
+  }
+
+  .timer-controls {
+    gap: 9px;
+  }
+
+  .timer-start {
+    min-width: 130px;
+    padding: 13px 16px;
+  }
+}

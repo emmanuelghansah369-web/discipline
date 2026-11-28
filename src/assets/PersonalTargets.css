@@ -1,0 +1,124 @@
+
+.targets-section {
+  margin: 35px 0;
+  color: var(--text);
+}
+
+.targets-heading {
+  margin-bottom: 22px;
+}
+
+.targets-heading h2 {
+  margin: 8px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+}
+
+.targets-heading p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.targets-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.target-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.target-card h3 {
+  font-size: 16px;
+  margin: 0 0 7px;
+}
+
+.target-card p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 22px;
+}
+
+.target-progress {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin-bottom: 13px;
+}
+
+.target-progress strong {
+  font-size: 30px;
+  color: var(--gold);
+}
+
+.target-progress span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.target-track {
+  height: 7px;
+  background: var(--surface-3);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.target-fill {
+  height: 100%;
+  background: var(--gold);
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.target-percentage {
+  display: block;
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.target-card label {
+  display: block;
+  margin-top: 22px;
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.target-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  outline: none;
+}
+
+.target-card input:focus {
+  border-color: var(--gold);
+}
+
+.target-complete {
+  display: block;
+  color: var(--green);
+  font-size: 12px;
+  margin-top: 13px;
+}
+
+@media (max-width: 900px) {
+  .targets-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .targets-grid {
+    grid-template-columns: 1fr;
+  }
+}

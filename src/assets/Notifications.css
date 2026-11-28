@@ -1,0 +1,167 @@
+
+.notifications-section {
+  margin-top: 40px;
+  padding-bottom: 35px;
+}
+
+.notifications-section .section-heading {
+  margin-bottom: 24px;
+}
+
+.notifications-section .section-eyebrow {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.notifications-section .section-heading h2 {
+  color: var(--text);
+  font-size: 25px;
+  margin: 8px 0;
+}
+
+.notifications-section .section-heading p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.notification-settings,
+.reminders-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 18px;
+}
+
+.notification-settings {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.notification-settings h3,
+.reminders-panel h3 {
+  color: var(--text);
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+.notification-settings p {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 0;
+}
+
+.notification-permission-btn,
+.reminder-form button {
+  background: var(--gold);
+  color: #111;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.reminder-form {
+  display: grid;
+  grid-template-columns: 1fr 140px auto;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.reminder-form input {
+  min-width: 0;
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+  outline: none;
+}
+
+.reminder-form input:focus {
+  border-color: var(--gold);
+}
+
+.notification-message {
+  color: var(--gold-light);
+  font-size: 12px;
+  margin-top: 14px;
+}
+
+.empty-reminders {
+  color: var(--muted);
+  font-size: 13px;
+  padding: 20px 0 5px;
+}
+
+.reminder-list {
+  margin-top: 20px;
+}
+
+.reminder-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 0;
+  border-top: 1px solid var(--border);
+}
+
+.reminder-item > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.reminder-item strong {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.reminder-item span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.reminder-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.reminder-actions button {
+  background: var(--surface-2);
+  color: var(--gold-light);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 7px 12px;
+  cursor: pointer;
+}
+
+.reminder-actions .delete-reminder {
+  color: #e58b8b;
+}
+
+@media (max-width: 650px) {
+  .notification-settings {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .reminder-form {
+    grid-template-columns: 1fr;
+  }
+
+  .reminder-form button {
+    width: 100%;
+  }
+
+  .reminder-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
